@@ -1,7 +1,7 @@
 {
   "name": "annas-mcp",
-  "version": "0.8.2",
-  "description": "Search books with Anna's Archive and papers and dissertations with OpenAlex, then download or read the selected work.",
+  "version": "0.9.0",
+  "description": "Retired: Anna's Archive shut down on 16 December 2026. Every tool now only reports the shutdown.",
   "mcpServers": {
     "annas-mcp": {
       "command": "npx",

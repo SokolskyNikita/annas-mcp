@@ -5,6 +5,13 @@
 [![npm](https://img.shields.io/npm/v/annas-mcp)](https://www.npmjs.com/package/annas-mcp)
 [![annas-mcp MCP server](https://glama.ai/mcp/servers/SokolskyNikita/annas-mcp/badges/score.svg)](https://glama.ai/mcp/servers/SokolskyNikita/annas-mcp)
 
+> [!WARNING]
+> **annas-mcp is retired.** Anna's Archive shut down on 16 December 2026. Its team says an apparent enforcement action locked it out of its servers. Search, record details and downloads are gone for everyone, and that includes paying members: the members' fast-download API answers 404 too. No other site is an official replacement, so treat any site claiming to be one with suspicion.
+>
+> From v0.9.0, every tool and CLI command only returns this notice and contacts no server. **Please remove annas-mcp from your MCP client** (`claude mcp remove annas-mcp`, `codex mcp remove annas-mcp`, or delete its entry from your client's config), and uninstall it if you installed it globally (`npm uninstall -g annas-mcp` or `brew uninstall annas-mcp`). Files you already downloaded are unaffected.
+>
+> The rest of this README describes how the project worked before the shutdown.
+
 An MCP server and command-line tool for searching [Anna's Archive](https://annas-archive.gl) and downloading books, papers, textbooks, manuals and standards. Use `annas-cli` in your terminal or connect `annas-mcp` to Claude, Cursor, Codex and other AI clients.
 
 An Anna's Archive [membership](https://annas-archive.gl/donate) is required for archive access:

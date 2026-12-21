@@ -24,7 +24,7 @@ type serviceFactory func() (*service, error)
 func RunCLI() int {
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()
-	return executeCLI(ctx, os.Args[1:], os.Stdout, os.Stderr, loadCLIService)
+	return runRoot(ctx, shutDown(newRootCommand(loadCLIService)), os.Args[1:], os.Stdout, os.Stderr)
 }
 
 func loadCLIService() (*service, error) {
@@ -35,7 +35,10 @@ func loadCLIService() (*service, error) {
 }
 
 func executeCLI(ctx context.Context, args []string, stdout, stderr io.Writer, factory serviceFactory) int {
-	root := newRootCommand(factory)
+	return runRoot(ctx, newRootCommand(factory), args, stdout, stderr)
+}
+
+func runRoot(ctx context.Context, root *cobra.Command, args []string, stdout, stderr io.Writer) int {
 	// The npm CLI launcher sets argv[0] while sharing the same native binary.
 	if name := filepath.Base(os.Args[0]); name == "annas-cli" || name == "annas-cli.exe" {
 		root.Use = "annas-cli"

@@ -53,7 +53,7 @@ homebrew_casks:
     custom_block: |
       binary "annas-mcp", target: "annas-cli"
     homepage: "https://github.com/SokolskyNikita/annas-mcp"
-    description: "Search and download books, papers and dissertations from Anna's Archive and OpenAlex"
+    description: "Retired: Anna's Archive shut down on 16 December 2026; every command now only reports the shutdown"
     repository:
       owner: SokolskyNikita
       name: homebrew-tap

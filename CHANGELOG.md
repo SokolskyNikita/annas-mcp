@@ -2,6 +2,10 @@
 
 Release dates are GitHub publication dates in UTC. Versions up to v0.0.15 were published from an earlier repository that was forked from iosifache/annas-mcp. v0.0.16 restarted the project from a fresh history once all of that code had been rewritten, so those earlier tags are not available here.
 
+## [v0.9.0](https://github.com/SokolskyNikita/annas-mcp/releases/tag/v0.9.0) - 2026-12-21
+
+- Retire the server. Anna's Archive shut down on 16 December 2026: its mirrors serve only a notice saying the team was locked out of its servers, and every other path, the members' fast-download API included, answers 404. Every MCP tool and CLI command now returns a `SHUTDOWN` notice without contacting any server, and asks you to remove annas-mcp from your MCP client. The OpenAlex paper tools are retired with the rest. Help and `--version` still work.
+
 ## [v0.8.2](https://github.com/SokolskyNikita/annas-mcp/releases/tag/v0.8.2) - 2026-11-07
 
 - Publish v0.8.1's changes to npm, the MCP Registry and the new Homebrew tap. The v0.8.1 release workflow stopped at the Homebrew step, after attaching the binaries, so v0.8.1 never reached npm or Homebrew. The server is unchanged from v0.8.1.

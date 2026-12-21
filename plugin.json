@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "annas-mcp",
-  "description": "Search books with Anna's Archive and papers and dissertations with OpenAlex, then download or read the selected work.",
+  "description": "Retired: Anna's Archive shut down on 16 December 2026. Every tool now only reports the shutdown.",
   "author": {
     "name": "Nikita Sokolsky",
     "url": "https://github.com/SokolskyNikita"

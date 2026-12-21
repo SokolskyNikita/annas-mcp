@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.SokolskyNikita/annas-mcp",
   "title": "Anna's Archive and OpenAlex",
-  "description": "Find books, papers and dissertations with Anna's Archive and OpenAlex, then download or read them.",
+  "description": "Retired: Anna's Archive shut down on 16 December 2026. Every tool now only reports the shutdown.",
   "websiteUrl": "https://github.com/SokolskyNikita/annas-mcp",
   "repository": {
     "url": "https://github.com/SokolskyNikita/annas-mcp",
     "source": "github"
   },
-  "version": "0.8.2",
+  "version": "0.9.0",
   "icons": [
     {
       "src": "https://raw.githubusercontent.com/SokolskyNikita/annas-mcp/main/assets/icon.png",
@@ -30,7 +30,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "annas-mcp",
-      "version": "0.8.2",
+      "version": "0.9.0",
       "transport": {
         "type": "stdio"
       },

@@ -458,7 +458,8 @@ async function main() {
     const invalidCLI = await runLauncher(["book-search", "example", "--timeout", "0s"], env, "annas-cli");
     assert.equal(invalidCLI.status, 1, "CLI must preserve the binary's failure exit code");
     assert.equal(invalidCLI.stdout, "");
-    assert.match(invalidCLI.stderr, /^\[INVALID_ARGUMENT\].*timeout/);
+    // Every command now reports the shutdown; the launcher must pass it through.
+    assert.match(invalidCLI.stderr, /^\[SHUTDOWN\] annas-mcp no longer works/);
 
     const server = spawn(process.execPath, ["bin/annas-mcp.js"], {
       cwd: root,

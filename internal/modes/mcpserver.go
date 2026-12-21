@@ -73,6 +73,10 @@ func paperToolFailure(err error) (*mcp.CallToolResult, any, error) {
 }
 
 func newMCPServer(svc *service, searchTimeout, downloadTimeout time.Duration) *mcp.Server {
+	return newMCPServerWithInstructions(svc, searchTimeout, downloadTimeout, serverInstructions)
+}
+
+func newMCPServerWithInstructions(svc *service, searchTimeout, downloadTimeout time.Duration, instructions string) *mcp.Server {
 	server := mcp.NewServer(&mcp.Implementation{
 		Name:       "annas-mcp",
 		Version:    version.GetVersion(),
@@ -82,7 +86,7 @@ func newMCPServer(svc *service, searchTimeout, downloadTimeout time.Duration) *m
 			{Source: iconURL + ".svg", MIMEType: "image/svg+xml", Sizes: []string{"any"}},
 		},
 	}, &mcp.ServerOptions{
-		Instructions: serverInstructions,
+		Instructions: instructions,
 		Capabilities: &mcp.ServerCapabilities{},
 	})
 	mcp.AddTool(server, tool("book_search", "Search books", "Search books, textbooks, manuals and standards by title, author or topic, optionally filtered by format, language, content type, source library or year and sorted. Returns one page with hash, format, year, fast_download and metadata. Set include_stats to add public per-file downloads, quality votes, reports, lists and comments. Pass a selected hash to book_download, or to book_details for ISBNs, edition and file problems.", true),
